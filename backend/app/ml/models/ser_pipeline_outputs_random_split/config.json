@@ -1,0 +1,29 @@
+{
+  "sample_rate": 16000,
+  "duration": 3.0,
+  "emotions": [
+    "neutral",
+    "calm",
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgust",
+    "surprised"
+  ],
+  "label2idx": {
+    "neutral": 0,
+    "calm": 1,
+    "happy": 2,
+    "sad": 3,
+    "angry": 4,
+    "fearful": 5,
+    "disgust": 6,
+    "surprised": 7
+  },
+  "split_type": "random_stratified_non_actor_disjoint",
+  "random_state": 42,
+  "note": "Same 1440 RAVDESS speech clips as the deployed actor-disjoint model_c, but split by sample (stratified by label, random_state=42) instead of by actor. Speaker identity can leak across train/val/test here -- this is a disclosed methodology difference, not a replacement for the speaker-independent evaluation documented in MODEL_EVALUATION.md.",
+  "test_accuracy": 0.6611111111111111,
+  "test_macro_f1": 0.6471177838174336
+}

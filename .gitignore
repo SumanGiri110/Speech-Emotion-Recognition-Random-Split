@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env / secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model weights intentionally excluded from this snapshot (see README.md)
+model_b_wav2vec2_finetuned_random_split.pt
+model_b_wav2vec2.pt

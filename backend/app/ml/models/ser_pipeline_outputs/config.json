@@ -1,0 +1,27 @@
+{
+  "sample_rate": 16000,
+  "duration": 3.0,
+  "n_mels": 128,
+  "n_fft": 1024,
+  "hop_length": 256,
+  "emotions": [
+    "neutral",
+    "calm",
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgust",
+    "surprised"
+  ],
+  "label2idx": {
+    "neutral": 0,
+    "calm": 1,
+    "happy": 2,
+    "sad": 3,
+    "angry": 4,
+    "fearful": 5,
+    "disgust": 6,
+    "surprised": 7
+  }
+}

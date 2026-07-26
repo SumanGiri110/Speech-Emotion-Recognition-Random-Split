@@ -1,0 +1,18 @@
+app_name: "EmotionSense"
+logo_url: "/logo.png"
+theme_colors:
+  primary: "#4F46E5"
+  secondary: "#6366F1"
+taglines:
+  - "Understand Emotions, Enhance Support"
+  - "Real-time Emotional Intelligence for CX"
+feature_flags:
+  enable_dark_mode: true
+  enable_supervisor_dashboard: true
+dashboard_text:
+  welcome_admin: "Welcome, Admin! Manage your team and settings."
+  welcome_supervisor: "Welcome, Supervisor! Monitor your employees' emotional interactions."
+  welcome_employee: "Welcome, Employee! See your emotional insights."
+branding_settings:
+  font_family: "Inter, sans-serif"
+  button_style: "rounded"
